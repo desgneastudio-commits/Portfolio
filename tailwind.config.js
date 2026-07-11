@@ -1,0 +1,65 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        'primary-bg': '#F7F7F3',
+        'surface-light': '#EFEFEB',
+        'text-near-black': '#0A0A0A',
+        'text-charcoal': '#333333',
+        'text-secondary': '#6F6F6A',
+        'text-muted': '#93938D',
+        'border-primary': '#DEDED8',
+        'border-secondary': '#EAEAE5',
+        'bg-cinematic': '#090909',
+        'bg-cinematic-secondary': '#151515',
+        'brand-red': '#ED1B24',
+        'brand-red-accessible': '#D21620',
+        'brand-red-hover': '#B20F18',
+        'brand-red-pale': '#FCE9EA',
+      },
+      fontFamily: {
+        sans: ['Satoshi', 'General Sans', 'Manrope', 'Geist', 'Inter', 'Arial', 'sans-serif'],
+      },
+      spacing: {
+        '4': '4px',
+        '8': '8px',
+        '12': '12px',
+        '16': '16px',
+        '24': '24px',
+        '32': '32px',
+        '40': '40px',
+        '48': '48px',
+        '64': '64px',
+        '80': '80px',
+        '96': '96px',
+        '112': '112px',
+        '128': '128px',
+        '144': '144px',
+        '160': '160px',
+        '192': '192px',
+      },
+      borderRadius: {
+        'control': '8px',
+        'button': '8px',
+        'card': '12px',
+        'media': '16px',
+        'hero': '18px',
+        'pill': '999px',
+      },
+      boxShadow: {
+        'elevation': '0 18px 50px rgba(10,10,10,0.06)',
+      },
+      transitionTimingFunction: {
+        'primary': 'cubic-bezier(0.22,1,0.36,1)',
+        'panel': 'cubic-bezier(0.16,1,0.3,1)',
+        'micro': 'cubic-bezier(0.4,0,0.2,1)',
+      },
+    },
+  },
+  plugins: [],
+}
